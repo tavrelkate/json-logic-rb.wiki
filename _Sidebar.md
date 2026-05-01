@@ -17,5 +17,3 @@
   - [Comparisons](JsonLogic-Semantic#comparisons)
   - [Truthiness](JsonLogic-Semantic#truthiness)
 - [Security](Security)
-- [License](License)
-- [Maintainers](Maintainers)
