@@ -1,5 +1,3 @@
-## Install
-
 Download the gem locally
 ```bash
 gem install json-logic-rb
