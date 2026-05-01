@@ -1,5 +1,3 @@
-## Quick start
-
 ```ruby
 require 'json_logic'
 
