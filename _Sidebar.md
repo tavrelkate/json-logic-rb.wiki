@@ -5,7 +5,7 @@
 - [Compliance](Compliance)
 - [Supported Operations (Built-in)](#supported-operations-built-in)
 - [Adding Operations](Adding Operations)
-  - [Enable JsonLogic Semantics (optional)](Adding Operations#enable-jsonlogic-semantics-optional)
+  - [Enable JsonLogic Semantics (optional)](Adding Operations)
   - [Parameters](#parameters)
   - [Proc and Lambda](#proc-and-lambda)
   - [Class](#class)
