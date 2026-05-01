@@ -2,7 +2,7 @@
 - [What](#what)
 - [Install](#install)
 - [Quick start](#quick-start)
-- [Compliance](#compliance)
+- [Compliance](Compliance)
 - [Supported Operations (Built-in)](#supported-operations-built-in)
 - [Adding Operations](#adding-operations)
   - [Enable JsonLogic Semantics (optional)](#enable-jsonlogic-semantics-optional)
