@@ -1,4 +1,4 @@
-## Table of Contents
+## Content
 
 - [Install](Install)
 - [Quick start](Quick-start)
