@@ -1,6 +1,3 @@
-## Supported Operations (Built-in)
-
-
 | Operator | Supported | Source |
 |---|---:|---|
 | [Data / Presence](https://jsonlogic.com/operations.html#accessing-data) | | |
