@@ -1,6 +1,5 @@
 ## Table of Contents
 
-- [What](What)
 - [Install](Install)
 - [Quick start](Quick-start)
 - [Compliance](Compliance)
